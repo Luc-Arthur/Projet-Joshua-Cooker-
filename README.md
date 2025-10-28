@@ -1,61 +1,151 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
 
-## About Laravel
+# 🧑‍🍳 **Joshua Cooker — Expérience Digitale Culinaire**
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+![Bannière du Projet Joshua Cooker](https://example.com/path/to/your/banner.jpg)
+*Une vitrine immersive au croisement de la gastronomie et du design numérique.*
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+---
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+## 🚀 À Propos du Projet
 
-## Learning Laravel
+Le projet **Joshua Cooker** est la création d’une **plateforme web sur mesure** pour l’artiste culinaire **Joshua Cooker**, alliant **portfolio artistique**, **blog de recettes**, et **agenda d’événements**.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+L’objectif : offrir une **expérience digitale haut de gamme**, à la fois esthétique, fluide et totalement autonome.
+Grâce à un **back-office personnalisé**, Joshua peut gérer ses recettes, événements et galeries sans assistance technique.
 
-You may also try the [Laravel Bootcamp](https://bootcamp.laravel.com), where you will be guided through building a modern Laravel application from scratch.
+> 🥇 Une interface pensée comme une œuvre : élégante, narrative et vivante.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+---
 
-## Laravel Sponsors
+## 🛠️ Stack Technologique
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+Ce projet repose sur le **TALL Stack**, enrichi d’outils modernes pour une expérience immersive et performante.
 
-### Premium Partners
+| Domaine                        | Outils / Technologies                                                             |
+| ------------------------------ | --------------------------------------------------------------------------------- |
+| **Framework Principal**        | [Laravel 12](https://laravel.com/) (PHP 8.2+)                                     |
+| **Interface Utilisateur (UI)** | [Tailwind CSS 3](https://tailwindcss.com/)                                        |
+| **Composants Dynamiques**      | [Livewire 3](https://livewire.laravel.com/), [Alpine.js 3](https://alpinejs.dev/) |
+| **Animations Narratives**      | [GSAP](https://greensock.com/gsap/)                                               |
+| **Base de Données**            | MySQL                                                                             |
+| **Environnement Dev**          | Laravel Herd / Valet                                                              |
+| **Compilation d’Assets**       | [Vite](https://vitejs.dev/)                                                       |
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+> 🧩 Architecture modulaire, composants réutilisables, et performances optimisées pour une navigation instantanée.
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## ✨ Fonctionnalités Clés
 
-## Code of Conduct
+### 🎨 Partie Publique (Frontend)
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+* **Design sur mesure :** thème sombre, typographie raffinée et hiérarchie visuelle élégante.
+* **Animations immersives :** séquence d’introduction, effets au scroll, et transitions GSAP pour chaque section.
+* **Page "À propos de Joshua" :** biographie narrative + galerie interactive avec système de "likes".
+* **Listing de recettes :** filtres Livewire dynamiques, transitions douces et effets visuels au survol.
+* **Gestion des événements :** pages détaillées avec galeries photo et système de tri entre événements passés et à venir.
+* **Navigation intelligente :** barre auto-masquante et menu overlay immersif sur mobile.
 
-## Security Vulnerabilities
+### ⚙️ Espace d’Administration (Backend)
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+* **Dashboard sur mesure :** tableau de bord sombre avec statistiques et raccourcis intelligents.
+* **CRUDs avancés :**
 
-## License
+  * Gestion complète des **Recettes**, **Événements**, **Biographie** et **Bibliographie**.
+  * Téléversement d’images, gestion de galeries et aperçu en temps réel.
+* **Autonomie totale du client :** aucun besoin d’intervention développeur pour publier ou modifier du contenu.
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+---
+
+## 🧭 Architecture & Expérience
+
+* **Organisation en composants Blade + Livewire**, pour un code clair et modulaire.
+* **Animations scénarisées GSAP** : apparitions séquentielles, effets de parallaxe et transitions de page fluides.
+* **Optimisation UX/UI :**
+
+  * Labels flottants et formulaires glassmorphism.
+  * État “loading” animé sur les boutons (`wire:loading`).
+  * Messages de succès stylisés avec transitions.
+
+---
+
+## 🚀 Démarrage Rapide
+
+### 🔧 Prérequis
+
+* PHP 8.2+
+* Composer
+* Node.js + npm
+* Base de données MySQL locale
+
+### 1️⃣ Cloner le Projet
+
+```bash
+git clone https://github.com/votre-nom/joshua-cooker.git
+cd joshua-cooker
+```
+
+### 2️⃣ Installer les Dépendances
+
+```bash
+composer install
+npm install
+```
+
+### 3️⃣ Configuration Environnement
+
+```bash
+cp .env.example .env
+php artisan key:generate
+```
+
+### 4️⃣ Configurer la Base de Données
+
+```env
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=joshua_cooker_db
+DB_USERNAME=root
+DB_PASSWORD=
+```
+
+Créez la base `joshua_cooker_db` dans votre gestionnaire préféré.
+
+### 5️⃣ Migrations & Liens
+
+```bash
+php artisan migrate
+php artisan storage:link
+```
+
+### 6️⃣ Lancer le Projet
+
+```bash
+# Serveur Laravel
+php artisan serve
+
+# Serveur Vite (assets)
+npm run dev
+```
+
+> 🌐 Accédez à l’application : [http://127.0.0.1:8000](http://127.0.0.1:8000)
+
+---
+
+## 🎨 Conventions & Qualité du Code
+
+* Respect des standards **PSR-12** pour le code PHP.
+* Utilisation exclusive de **classes utilitaires Tailwind CSS** pour le style.
+* Code commenté et structuré pour faciliter l’évolution du projet.
+* Préparation à la **CI/CD (GitHub Actions)** pour déploiement futur.
+
+---
+
+## 💬 À Propos du Développeur
+
+> *Ce projet a été conçu et développé avec passion, souci du détail et amour du design.*
+> Pour toute question, collaboration ou maintenance, contactez :
+> 📧 **adelawale927@gmail.com**
+> ou consultez notre profil GitHub / LinkedIn(www.linkedin.com/in/luc-arthur-lawale-00a489334).
