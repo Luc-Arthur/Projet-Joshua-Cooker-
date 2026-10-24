@@ -2,7 +2,8 @@
 
 # 🧑‍🍳 **Joshua Cooker — Expérience Digitale Culinaire**
 
-![Bannière du Projet Joshua Cooker](https://example.com/path/to/your/banner.jpg)
+> 📸 *Captures d'écran à venir.*
+
 *Une vitrine immersive au croisement de la gastronomie et du design numérique.*
 
 ---
@@ -82,8 +83,8 @@ Ce projet repose sur le **TALL Stack**, enrichi d’outils modernes pour une exp
 ### 1️⃣ Cloner le Projet
 
 ```bash
-git clone https://github.com/votre-nom/joshua-cooker.git
-cd joshua-cooker
+git clone https://github.com/Luc-Arthur/Projet-Joshua-Cooker-.git
+cd Projet-Joshua-Cooker-
 ```
 
 ### 2️⃣ Installer les Dépendances
@@ -148,4 +149,4 @@ npm run dev
 > *Ce projet a été conçu et développé avec passion, souci du détail et amour du design.*
 > Pour toute question, collaboration ou maintenance, contactez :
 > 📧 **adelawale927@gmail.com**
-> ou consultez notre profil GitHub / LinkedIn(www.linkedin.com/in/luc-arthur-lawale-00a489334).
+> ou consultez mon profil [LinkedIn](https://www.linkedin.com/in/luc-arthur-lawale-00a489334).
